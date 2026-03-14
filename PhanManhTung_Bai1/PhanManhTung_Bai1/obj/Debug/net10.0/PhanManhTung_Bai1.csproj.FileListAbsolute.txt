@@ -1,0 +1,14 @@
+D:\C#\Baitapgenriccoloection\PhanManhTung_Bai1\PhanManhTung_Bai1\bin\Debug\net10.0\PhanManhTung_Bai1.exe
+D:\C#\Baitapgenriccoloection\PhanManhTung_Bai1\PhanManhTung_Bai1\bin\Debug\net10.0\PhanManhTung_Bai1.deps.json
+D:\C#\Baitapgenriccoloection\PhanManhTung_Bai1\PhanManhTung_Bai1\bin\Debug\net10.0\PhanManhTung_Bai1.runtimeconfig.json
+D:\C#\Baitapgenriccoloection\PhanManhTung_Bai1\PhanManhTung_Bai1\bin\Debug\net10.0\PhanManhTung_Bai1.dll
+D:\C#\Baitapgenriccoloection\PhanManhTung_Bai1\PhanManhTung_Bai1\bin\Debug\net10.0\PhanManhTung_Bai1.pdb
+D:\C#\Baitapgenriccoloection\PhanManhTung_Bai1\PhanManhTung_Bai1\obj\Debug\net10.0\PhanManhTung_Bai1.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\Baitapgenriccoloection\PhanManhTung_Bai1\PhanManhTung_Bai1\obj\Debug\net10.0\PhanManhTung_Bai1.AssemblyInfoInputs.cache
+D:\C#\Baitapgenriccoloection\PhanManhTung_Bai1\PhanManhTung_Bai1\obj\Debug\net10.0\PhanManhTung_Bai1.AssemblyInfo.cs
+D:\C#\Baitapgenriccoloection\PhanManhTung_Bai1\PhanManhTung_Bai1\obj\Debug\net10.0\PhanManhTung_Bai1.csproj.CoreCompileInputs.cache
+D:\C#\Baitapgenriccoloection\PhanManhTung_Bai1\PhanManhTung_Bai1\obj\Debug\net10.0\PhanManhTung_Bai1.dll
+D:\C#\Baitapgenriccoloection\PhanManhTung_Bai1\PhanManhTung_Bai1\obj\Debug\net10.0\refint\PhanManhTung_Bai1.dll
+D:\C#\Baitapgenriccoloection\PhanManhTung_Bai1\PhanManhTung_Bai1\obj\Debug\net10.0\PhanManhTung_Bai1.pdb
+D:\C#\Baitapgenriccoloection\PhanManhTung_Bai1\PhanManhTung_Bai1\obj\Debug\net10.0\PhanManhTung_Bai1.genruntimeconfig.cache
+D:\C#\Baitapgenriccoloection\PhanManhTung_Bai1\PhanManhTung_Bai1\obj\Debug\net10.0\ref\PhanManhTung_Bai1.dll
